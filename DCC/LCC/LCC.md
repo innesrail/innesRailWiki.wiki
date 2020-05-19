@@ -1,6 +1,10 @@
 # Layout Command Control (LCC)
 
-The NMRA Layout Command Control standards are based on the [OpenLCB](www.openlcb.org) project
+The NMRA Layout Command Control standards are based on the [OpenLCB](www.openlcb.org) project.
+
+LCC provides a bus for *nodes* to communicate.  This allows communication between multiple components controlling a layout.  LCC complements DCC, it does not replace it, but an implementation may choose to move some component control, such as signals and points, from DCC to LCC.
+
+LCC uses **CAN** bus technology.  CAN is an industry standard protocol, which is used across a number of industries.  It provides an efficient mechanism for nodes on the bus to reliably communicate in potentially electrically *noisy* environments at high network utilisation, so is an ideal technology to use for layout control.
 
 ## Workshop/talks
 
