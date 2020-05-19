@@ -10,6 +10,7 @@ The current draw allows the presence of rolling stock anywhere within a section 
 ## Sample Circuits
 
 - [Comparator Based DCC](http://www.circuitous.ca/DccBOD339393.html)
+- Current Sensing - see links at bottom of this page
 
 ## Decoder transmission to identify loco occupying block
 
@@ -21,3 +22,4 @@ Not all controllers or power boosters support the NMRA decoder transmission DCC 
 
 - [Current Sensing and Occupancy Detection for DCC](http://thenscaler.com/?p=1080)
 - [Block Detection](http://www.wiringfordcc.com/blockdet.htm)
+- [Current Sensing](http://www.trainelectronics.com/DCC_Arduino/Current_Sense/index.htm)
