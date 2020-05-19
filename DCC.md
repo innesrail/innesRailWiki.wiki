@@ -10,7 +10,7 @@ The train speed and direction is no longer controlled by the power being supplie
 
 DCC only works in one direction, the controller sends signals onto the track.  The controller cannot receive any data from the decoders on the track via DCC.  However, there is an extension to the DCC standard which does allow decoders to write a small amount of data to the track for, this is not widely adopted my commercial systems and some commercial systems have competing extensions, which are not part of the DCC standard to provide this data back channel.  To be able to read the data from a decoder there usually needs to be additional hardware installed on the layout.  This topic is discussed further in the [Block Detection](BlockDetection.md) section.
 
-To receive feedback from sensors around the layout, DCC is not used.  There is a complementary [NMRA standard](https://www.nmra.org) called [**Layout Command Control (LCC)**](./LCC.md).
+To receive feedback from sensors around the layout, DCC is not used.  There is a complementary [NMRA standard](https://www.nmra.org) called [**Layout Command Control (LCC)**](LCC.md).
 
 ## Useful websites
 
