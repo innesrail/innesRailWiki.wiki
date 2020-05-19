@@ -1,4 +1,4 @@
-# Digital Command Control (DCC) Arduino controller
+# Digital Command Control Arduino controller
 
 The implementation of a DCC controller based on an Arduino with the motor shield installed.
 
