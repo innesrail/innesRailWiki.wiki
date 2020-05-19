@@ -11,6 +11,11 @@ The current draw allows the presence of rolling stock anywhere within a section 
 
 - [Comparator Based DCC](http://www.circuitous.ca/DccBOD339393.html)
 
+## Decoder transmission to identify loco occupying block
+
+There is part of the DCC standard that allows a decoder to transmit a small amount of information.  However, this needs to be supported in by the components providing power to the track and there needs to be sensors around the track that can read the data from decoders and publish it.  
+
+Not all controllers or power boosters support the NMRA decoder transmission DCC standard and some manufacturers implement a proprietary, incompatible system, so if you want this feature you need to ensure that the controller/power boosters, loco decoders are compatible and there are modules installed on the layout that can read the decoder data from the track.
 
 ## Useful sites
 
