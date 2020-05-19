@@ -6,8 +6,9 @@
 
 ## Groups
 
-1. [Open LCB](https://openlcb.org) - creators of LCC standard
-2. [Model Electronic Railway Group (MERG)](https://www.merg.org.uk)
+- [Open LCB](https://openlcb.org) - creators of LCC standard
+- [Model Electronic Railway Group (MERG)](https://www.merg.org.uk) - creators of CBUS, an incompatible Layout Control Bus to the NMRA LCC standard
+- [BiDiB](http://www.bidib.org) - a bus standard organisation, which doesn't appear to have gained much support.  There is very limited recent activity
 
 
 ### Forums
