@@ -3,7 +3,7 @@
 ## Technical railway information
 
 - [The Railway Technical Website](http://www.railway-technical.com)
-- [NetworkRail 0 Signals explained](https://www.networkrail.co.uk/stories/signals-explained/)
+- [NetworkRail - Signals explained](https://www.networkrail.co.uk/stories/signals-explained/)
 - [unipartRail  Signalling Handbook](https://www.unipartrail.com/assets/lightweight-signalling-handbook.pdf)
 - [British Rail - Modern Signalling 1980](https://www.youtube.com/watch?v=-dDO3VYJGf0&t=227s)
 - [BR signalling 1989](https://www.youtube.com/watch?v=wAO3JbXYRnI&t=1112s)
