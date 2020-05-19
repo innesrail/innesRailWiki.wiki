@@ -2,6 +2,7 @@
 
 ## Standard Bodies
 1. NMRA - [National Model Railroad Association](https://www.nmra.org) - USA standards body
+2. MOROP - [ European Association of Modelrailroader and Railroad Friends](https://www.morop.org/index.php/en/) - create the NEM standards (**N**orms of the **E**uropean **M**odel railroad)
 
 ## Groups
 
